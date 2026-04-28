@@ -1,0 +1,27 @@
+# Environment files (secrets)
+.env
+*.env
+
+# Logs
+logs/
+*.log
+
+# Task data
+/tmp/claude_bridge/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
